@@ -4,7 +4,7 @@ from selenium.webdriver.common.by import By
 import time
 import pyautogui
 
-driver = webdriver.Chrome() # NAVEGAR QUE VOCE ESTIVER INSTALADO (FIREFOX, CHROME, ETC...)!!
+driver = webdriver.Chrome() # NAVEGADOR QUE VOCE ESTIVER INSTALADO (FIREFOX, CHROME, ETC...)!!
 driver.get('https://instagram.com') # URL DO SITE QUE DESEJA ENTRAR!!
 driver.maximize_window() # DEIXA O WINDOWS EM TELA CHEIA!!
 time.sleep(2) # APÓS 2 SEGUNDOS DE PÁGINA ABERTA ELE COMEÇA A COLOCAR AS INFOS QUE VOCE FORNECEU!!
@@ -24,3 +24,4 @@ entrar.click()
 
 
 time.sleep(3600) # TEMPO MAXIMO DE NAVEGADOR ABERTO!!
+
